@@ -8,9 +8,9 @@ Once one sends a status ping to Redunda, the library gathers a lot of informatio
 
 Once the bot sends a status ping to Redunda, the following information is gathered:
 
- - `location` (`String`): This is a string which contains the location of the instance specified on Redunda.
- - `shouldStandby` (`Bool`): This is a bool which is `True` if the bot should be in standby; `False` when it shouldn't.
- - `eventCount` (`Int`): This is an int which contains the total number of events which have been received by Redunda for the bot which are unread.
+ - `location` (`str`): This is a string which contains the location of the instance specified on Redunda.
+ - `shouldStandby` (`bool`): This is a bool which is `True` if the bot should be in standby; `False` when it shouldn't.
+ - `eventCount` (`int`): This is an int which contains the total number of events which have been received by Redunda for the bot which are unread.
 
 One can simply access these values by doing:
 
